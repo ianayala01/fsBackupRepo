@@ -1,0 +1,5 @@
+0000000000000000 T initVCB
+                 U memset
+                 U __stack_chk_fail
+                 U strncpy
+                 U time
